@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Frontend API Consumer</h2>
+    <input type="text" id="title"><button onclick="add()">Add</button>
+    <ul id="list"></ul>
+    <script>
+        async function load() {
+            const res = await fetch('/api/tasks');
+            const data = await res.json();
+            document.getElementById('list').innerHTML = data.map(t => `<li>${t.title}</li>`).join('');
+        }
+        async function add() {
+            await fetch('/api/tasks', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({title: document.getElementById('title').value})
+            });
+            load();
+        }
+        load();
+    </script>
+</body>
+</html>

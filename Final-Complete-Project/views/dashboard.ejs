@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Smart Task Manager</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="navbar">
+        <h2>SmartTask Dashboard</h2>
+        <button class="btn btn-danger" id="logoutBtn">Logout</button>
+    </div>
+    
+    <div class="container">
+        <h3>✨ Add a New Task</h3>
+        <form id="taskForm" class="task-form-row">
+            <input type="text" id="title" class="form-control title-input" placeholder="What needs to be done?" required autocomplete="off">
+            <select id="priority" class="form-control priority-input">
+                <option value="Low">🟢 Low</option>
+                <option value="Medium" selected>🟡 Medium</option>
+                <option value="High">🔴 High</option>
+            </select>
+            <button type="submit" class="btn">Add Task</button>
+        </form>
+        
+        <hr>
+        
+        <h3>📝 Your Tasks</h3>
+        <div id="taskList">
+            <!-- Tasks will be injected here via main.js -->
+        </div>
+    </div>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Smart Task Manager</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="navbar">
+        <h2>SmartTask</h2>
+    </div>
+    <div class="container" style="max-width: 450px; margin-top: 10vh; text-align: center;">
+        <h3 style="font-size: 2rem; margin-bottom: 0.5rem;">Welcome Back 👋</h3>
+        <p style="color: var(--text-muted); margin-bottom: 2rem;">Please sign in to manage your tasks.</p>
+        
+        <form id="loginForm">
+            <input type="text" id="u" class="form-control" placeholder="Username" required autocomplete="username">
+            <input type="password" id="p" class="form-control" placeholder="Password" required autocomplete="current-password">
+            <button type="submit" class="btn" style="width: 100%; margin-top: 10px; padding: 14px;">Sign In</button>
+        </form>
+        <p style="margin-top: 2rem; font-size: 0.9rem; color: var(--text-muted);">
+            Test Credentials: <br>
+            <span style="color: var(--text-main);">Username: <strong>demo</strong> &nbsp;|&nbsp; Password: <strong>password123</strong></span>
+        </p>
+    </div>
+    <script src="/js/main.js"></script>
+</body>
+</html>

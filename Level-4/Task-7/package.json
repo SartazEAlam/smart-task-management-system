@@ -1,0 +1,5 @@
+{
+  "name": "task-7",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.18.2", "axios": "^1.3.5", "express-rate-limit": "^6.7.0", "helmet": "^6.1.5" }
+}

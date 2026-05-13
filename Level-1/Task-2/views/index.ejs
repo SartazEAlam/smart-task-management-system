@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 2</title>
+    <script src="/js/validation.js" defer></script>
+</head>
+<body>
+    <h1>Advanced Validation</h1>
+    <% if (error) { %> <p style="color:red;"><%= error %></p> <% } %>
+    <form id="taskForm" action="/submit" method="POST">
+        Task Name: <input type="text" id="taskName" name="taskName"><br><br>
+        Deadline: <input type="date" name="deadline" required><br><br>
+        <button type="submit">Add Task</button>
+    </form>
+    <ul>
+        <% tasks.forEach(t => { %> <li><%= t.taskName %> - <%= t.deadline %></li> <% }) %>
+    </ul>
+</body>
+</html>

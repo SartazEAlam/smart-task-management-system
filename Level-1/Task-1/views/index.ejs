@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head><title>Task 1</title></head>
+<body>
+    <h1>Basic Task Form</h1>
+    <% if (message) { %> <p style="color:green;"><%= message %></p> <% } %>
+    <form action="/submit" method="POST">
+        Task Name: <input type="text" name="taskName" required><br><br>
+        Priority: <select name="priority">
+            <option>Low</option><option>Medium</option><option>High</option>
+        </select><br><br>
+        <button type="submit">Add Task</button>
+    </form>
+</body>
+</html>
